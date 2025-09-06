@@ -1,0 +1,14 @@
+D:\VSCODE\Hospedagem\SistemaHospedagem\bin\Debug\net9.0\SistemaHospedagem.exe
+D:\VSCODE\Hospedagem\SistemaHospedagem\bin\Debug\net9.0\SistemaHospedagem.deps.json
+D:\VSCODE\Hospedagem\SistemaHospedagem\bin\Debug\net9.0\SistemaHospedagem.runtimeconfig.json
+D:\VSCODE\Hospedagem\SistemaHospedagem\bin\Debug\net9.0\SistemaHospedagem.dll
+D:\VSCODE\Hospedagem\SistemaHospedagem\bin\Debug\net9.0\SistemaHospedagem.pdb
+D:\VSCODE\Hospedagem\SistemaHospedagem\obj\Debug\net9.0\SistemaHospedagem.GeneratedMSBuildEditorConfig.editorconfig
+D:\VSCODE\Hospedagem\SistemaHospedagem\obj\Debug\net9.0\SistemaHospedagem.AssemblyInfoInputs.cache
+D:\VSCODE\Hospedagem\SistemaHospedagem\obj\Debug\net9.0\SistemaHospedagem.AssemblyInfo.cs
+D:\VSCODE\Hospedagem\SistemaHospedagem\obj\Debug\net9.0\SistemaHospedagem.csproj.CoreCompileInputs.cache
+D:\VSCODE\Hospedagem\SistemaHospedagem\obj\Debug\net9.0\SistemaHospedagem.dll
+D:\VSCODE\Hospedagem\SistemaHospedagem\obj\Debug\net9.0\refint\SistemaHospedagem.dll
+D:\VSCODE\Hospedagem\SistemaHospedagem\obj\Debug\net9.0\SistemaHospedagem.pdb
+D:\VSCODE\Hospedagem\SistemaHospedagem\obj\Debug\net9.0\SistemaHospedagem.genruntimeconfig.cache
+D:\VSCODE\Hospedagem\SistemaHospedagem\obj\Debug\net9.0\ref\SistemaHospedagem.dll
